@@ -1,0 +1,34 @@
+# =========================
+# dbt artifacts
+# =========================
+dbt/target/
+dbt/dbt_packages/
+dbt/logs/
+dbt/dbt_internal_packages/
+
+# =========================
+# Databricks bundle artifacts
+# =========================
+.databricks/
+logs/
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.pyc
+*.egg-info/
+venv/
+.env
+
+# =========================
+# IDE
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# OS
+# =========================
+.DS_Store
+Thumbs.db
