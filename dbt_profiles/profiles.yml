@@ -1,0 +1,24 @@
+# Profiles para conexão do dbt com o Databricks
+# Docs: https://docs.getdbt.com/docs/core/connect-data-platform/databricks-setup
+
+# O nome 'default' combina com o profile no dbt_project.yml
+default:
+  target: dev
+  outputs:
+    dev:
+      type: databricks
+      catalog: workspace
+      schema: dev
+      host: dbc-56352174-c77f.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/b83ff5bf59f6214a
+      token: "{{ env_var('DATABRICKS_TOKEN') }}"
+      threads: 4
+
+    prod:
+      type: databricks
+      catalog: workspace
+      schema: prod
+      host: dbc-56352174-c77f.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/b83ff5bf59f6214a
+      token: "{{ env_var('DATABRICKS_TOKEN') }}"
+      threads: 8
