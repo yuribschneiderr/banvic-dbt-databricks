@@ -1,0 +1,19 @@
+
+models:
+  - name: dim_agencias
+    description: "Modelo dimensão de agências"
+    columns:
+      - name: pk_agencia
+        description: Chave primária da agência
+      - name: nome_agencia
+        description: Nome da agência
+      - name: tipo_agencia
+        description: Tipo da agência
+      - name: data_abertura_agencia
+        description: Data de abertura da agência
+      - name: endereco_agencia
+        description: Endereço da agência
+      - name: cidade_agencia
+        description: Cidade onde a agência está localizada
+      - name: uf_agencia
+        description: Unidade federativa onde a agência está localizada
