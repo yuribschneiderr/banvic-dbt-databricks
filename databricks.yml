@@ -1,0 +1,30 @@
+# This file defines the structure of this project and how it is deployed
+# to production using Databricks Asset Bundles (DABs).
+# See https://docs.databricks.com/dev-tools/bundles/index.html for documentation.
+
+bundle:
+  name: banvic_dbt
+
+include:
+  - resources/*.yml
+
+# Deployment targets.
+# The default schema, catalog, etc. for dbt are defined in dbt_profiles/profiles.yml
+targets:
+  dev:
+    # The default target uses 'mode: development' to create a development copy.
+    # - Deployed resources get prefixed with '[dev my_user_name]'
+    # - Any job schedules and triggers are paused by defaultdbt
+    mode: development
+    default: true
+    workspace:
+      host: https://dbc-56352174-c77f.cloud.databricks.com
+
+  # Descomentar quando quiser configurar produção
+  # prod:
+  #   mode: production
+  #   workspace:
+  #     host: https://dbc-56352174-c77f.cloud.databricks.com
+  #   run_as:
+  #     # Configurar com service principal para produção
+  #     service_principal_name: sp-banvic-prod
