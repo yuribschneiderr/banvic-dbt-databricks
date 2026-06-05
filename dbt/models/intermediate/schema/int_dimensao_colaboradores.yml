@@ -1,0 +1,23 @@
+
+models:
+  - name: int_dimensao_colaboradores
+    description: "Modelo intermediário que enriquece colaboradores com dados de localidade"
+    columns:
+      - name: pk_colaborador
+        description: Chave primária do colaborador
+      - name: nome_colaborador
+        description: Nome completo do colaborador
+      - name: email_colaborador
+        description: Email do colaborador
+      - name: cpf_colaborador
+        description: CPF do colaborador sem formatação
+      - name: data_nascimento_colaborador
+        description: Data de nascimento do colaborador
+      - name: endereco_colaborador
+        description: Endereço do colaborador
+      - name: cep_colaborador
+        description: CEP do colaborador sem formatação
+      - name: cidade_colaborador
+        description: Cidade onde o colaborador reside
+      - name: uf_colaborador
+        description: Unidade federativa onde o colaborador reside
