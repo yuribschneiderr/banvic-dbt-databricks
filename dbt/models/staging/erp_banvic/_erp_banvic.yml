@@ -1,0 +1,70 @@
+
+sources:
+  - name: erp
+    schema: erp_banvic
+    tables:
+      - name: localidades
+        description: Tabela fonte de localidades com informação de cidade e estado.
+        columns:
+          - name: cod_localidade
+            description: Chave primária da tabela localidades.
+            data_tests: 
+              - unique
+              - not_null
+
+      - name: clientes
+        description: Tabela fonte de clientes com informação pessoal de cada cliente.
+        columns:
+          - name: cod_cliente
+            data_tests:
+              - unique
+              - not_null
+
+      - name: agencias
+        description: Tabela fonte de agências com informação de endereço e tipo.
+        columns:
+          - name: cod_agencia
+            data_tests:
+              - unique
+              - not_null
+
+      - name: colaboradores
+        description: Tabela fonte de colaboradores com informação pessoal de cada colaborador.
+        columns:
+          - name: cod_colaborador
+            data_tests:
+              - unique
+              - not_null
+
+      - name: colaborador_agencia
+        description: Tabela fonte de colaborador_agencia com informação de colaborador e agência.
+        data_tests:
+          - dbt_utils.unique_combination_of_columns:
+              arguments:
+                combination_of_columns:
+                  - cod_colaborador
+                  - cod_agencia
+
+      - name: contas
+        description: Tabela fonte de contas bancárias com informação de saldo e tipo de conta.
+        columns:
+          - name: num_conta
+            data_tests:
+              - unique
+              - not_null
+
+      - name: propostas_credito
+        description: Tabela fonte de propostas de crédito com informação de valores e status.
+        columns:
+          - name: cod_proposta
+            data_tests:
+              - unique
+              - not_null
+
+      - name: transacoes
+        description: Tabela fonte de transações bancárias com informação de valor e tipo.
+        columns:
+          - name: cod_transacao
+            data_tests:
+              - unique
+              - not_null

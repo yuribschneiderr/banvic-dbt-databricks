@@ -1,0 +1,23 @@
+
+models:
+  - name: stg_erp__colaboradores
+    description: "Modelo staging de colaboradores do ERP com renomeação e tipagem de colunas"
+    columns:
+      - name: pk_colaborador
+        description: Chave primária do colaborador
+      - name: fk_localidade
+        description: Chave estrangeira para a tabela de localidades
+      - name: fk_gerente
+        description: Chave estrangeira para o gerente do colaborador
+      - name: nome_colaborador
+        description: Nome completo do colaborador (primeiro nome + último nome)
+      - name: email_colaborador
+        description: Email do colaborador
+      - name: cpf_colaborador
+        description: CPF do colaborador sem formatação
+      - name: data_nascimento_colaborador
+        description: Data de nascimento do colaborador
+      - name: endereco_colaborador
+        description: Endereço do colaborador
+      - name: cep_colaborador
+        description: CEP do colaborador sem formatação

@@ -1,0 +1,11 @@
+
+models:
+  - name: stg_erp__localidades
+    description: "Modelo staging de localidades do ERP com renomeação e tipagem de colunas"
+    columns:
+      - name: pk_localidade
+        description: Chave primária da localidade
+      - name: cidade
+        description: Nome da cidade
+      - name: uf
+        description: Sigla da unidade federativa

@@ -1,0 +1,29 @@
+
+models:
+  - name: stg_erp__propostas_credito
+    description: "Modelo staging de propostas de crédito do ERP com renomeação e tipagem de colunas"
+    columns:
+      - name: pk_proposta
+        description: Chave primária da proposta de crédito
+      - name: fk_cliente
+        description: Chave estrangeira para a tabela de clientes
+      - name: fk_colaborador
+        description: Chave estrangeira para a tabela de colaboradores
+      - name: data_entrada_proposta
+        description: Data de entrada da proposta
+      - name: taxa_juros_mensal
+        description: Taxa de juros mensal da proposta
+      - name: valor_proposta
+        description: Valor total da proposta
+      - name: valor_financiamento
+        description: Valor do financiamento
+      - name: valor_entrada
+        description: Valor de entrada
+      - name: valor_prestacao
+        description: Valor da prestação mensal
+      - name: quantidade_parcelas
+        description: Quantidade de parcelas do financiamento
+      - name: carencia
+        description: Período de carência em meses
+      - name: status_proposta
+        description: Status atual da proposta (aprovada, rejeitada, em análise, etc.)
